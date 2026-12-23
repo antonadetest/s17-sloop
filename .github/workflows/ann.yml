@@ -1,0 +1,18 @@
+name: "s17wf<b title=\"x'y\">z</b>"
+on:
+  push:
+    branches: ['ann*']
+permissions:
+  contents: read
+jobs:
+  j:
+    name: "s17jn<b title=\"x'y\">z</b>"
+    runs-on: ubuntu-latest
+    steps:
+      - name: "s17sn<b title=\"x'y\">z</b>"
+        run: |
+          cat <<'EOF'
+          ::warning file=ann.md,line=1,endLine=1,title=s17at<b title="x'y">z</b>::s17am<b title="x'y">z</b>
+          ::error file=ann.md,line=1,endLine=1::s17an<b title="x'y">z</b>
+          EOF
+          echo 's17su<b title="x">z</b>' >> $GITHUB_STEP_SUMMARY
